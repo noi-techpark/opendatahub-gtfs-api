@@ -1,0 +1,7 @@
+ingress:
+  hosts:
+    - gtfs.api.opendatahub.testingmachine.eu
+
+env:
+  API_BASE_URL: https://gtfs.api.opendatahub.testingmachine.eu
+  LOG_LEVEL: info

@@ -1,0 +1,7 @@
+ingress:
+  hosts:
+    - gtfs.api.opendatahub.com
+
+env:
+  API_BASE_URL: https://gtfs.api.opendatahub.com
+  LOG_LEVEL: info

@@ -1,0 +1,22 @@
+image:
+  repository: ghcr.io/noi-techpark/com.opendatahub.api.gtfs/com.opendatahub.api.gtfs
+  pullPolicy: IfNotPresent
+  tag: latest
+
+replicaCount: 1
+
+service:
+  port: 80
+
+ingress:
+  className: nginx
+  hosts: []
+
+env: {}
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 128Mi
+  limits:
+    memory: 512Mi
